@@ -1,0 +1,73 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f8f9fa" />
+  
+  <!-- Title -->
+  <text x="400" y="40" font-family="Arial" font-size="24" text-anchor="middle" font-weight="bold" fill="#1428a0">Samsung EnnovateX AI Platform Architecture</text>
+  
+  <!-- Layers -->
+  <!-- Client Layer -->
+  <rect x="100" y="80" width="600" height="80" rx="10" ry="10" fill="#75b6e7" stroke="#1428a0" stroke-width="2" />
+  <text x="400" y="120" font-family="Arial" font-size="18" text-anchor="middle" fill="#000000" font-weight="bold">Client Applications</text>
+  <text x="400" y="145" font-family="Arial" font-size="14" text-anchor="middle" fill="#000000">Web, Mobile, IoT Devices, Smart Appliances</text>
+  
+  <!-- API Layer -->
+  <rect x="100" y="180" width="600" height="60" rx="10" ry="10" fill="#a7c7e7" stroke="#1428a0" stroke-width="2" />
+  <text x="400" y="215" font-family="Arial" font-size="18" text-anchor="middle" fill="#000000" font-weight="bold">Unified API Layer (FastAPI)</text>
+  
+  <!-- Adapter Layer -->
+  <rect x="100" y="260" width="600" height="120" rx="10" ry="10" fill="#c9e2f5" stroke="#1428a0" stroke-width="2" />
+  <text x="400" y="280" font-family="Arial" font-size="18" text-anchor="middle" fill="#000000" font-weight="bold">Adapter Layer</text>
+  
+  <!-- Individual Adapters -->
+  <rect x="120" y="300" width="130" height="60" rx="5" ry="5" fill="#ffffff" stroke="#1428a0" stroke-width="1" />
+  <text x="185" y="335" font-family="Arial" font-size="14" text-anchor="middle" fill="#000000">Text Adapter</text>
+  
+  <rect x="270" y="300" width="130" height="60" rx="5" ry="5" fill="#ffffff" stroke="#1428a0" stroke-width="1" />
+  <text x="335" y="335" font-family="Arial" font-size="14" text-anchor="middle" fill="#000000">Image Adapter</text>
+  
+  <rect x="420" y="300" width="130" height="60" rx="5" ry="5" fill="#ffffff" stroke="#1428a0" stroke-width="1" />
+  <text x="485" y="335" font-family="Arial" font-size="14" text-anchor="middle" fill="#000000">Audio Adapter</text>
+  
+  <rect x="570" y="300" width="130" height="60" rx="5" ry="5" fill="#ffffff" stroke="#1428a0" stroke-width="1" />
+  <text x="635" y="335" font-family="Arial" font-size="14" text-anchor="middle" fill="#000000">Video Adapter</text>
+  
+  <!-- Multimodal Fusion Layer -->
+  <rect x="100" y="400" width="600" height="60" rx="10" ry="10" fill="#a7c7e7" stroke="#1428a0" stroke-width="2" />
+  <text x="400" y="435" font-family="Arial" font-size="18" text-anchor="middle" fill="#000000" font-weight="bold">Multimodal Fusion Engine</text>
+  
+  <!-- Foundation Models Layer -->
+  <rect x="100" y="480" width="600" height="80" rx="10" ry="10" fill="#1428a0" stroke="#0c1a5f" stroke-width="2" />
+  <text x="400" y="510" font-family="Arial" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">Foundation Models</text>
+  <text x="400" y="535" font-family="Arial" font-size="14" text-anchor="middle" fill="#ffffff">Text, Image, Audio, Video Models</text>
+  
+  <!-- Arrows -->
+  <!-- Client to API -->
+  <line x1="400" y1="160" x2="400" y2="180" stroke="#1428a0" stroke-width="2" marker-end="url(#arrowhead)" />
+  
+  <!-- API to Adapter -->
+  <line x1="400" y1="240" x2="400" y2="260" stroke="#1428a0" stroke-width="2" marker-end="url(#arrowhead)" />
+  
+  <!-- Adapter to Fusion -->
+  <line x1="400" y1="380" x2="400" y2="400" stroke="#1428a0" stroke-width="2" marker-end="url(#arrowhead)" />
+  
+  <!-- Fusion to Models -->
+  <line x1="400" y1="460" x2="400" y2="480" stroke="#1428a0" stroke-width="2" marker-end="url(#arrowhead)" />
+  
+  <!-- Arrowhead marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1428a0" />
+    </marker>
+  </defs>
+  
+  <!-- Utility Components -->
+  <rect x="720" y="180" width="60" height="380" rx="10" ry="10" fill="#e0e0e0" stroke="#4d4d4d" stroke-width="2" />
+  <text x="750" y="370" font-family="Arial" font-size="14" text-anchor="middle" fill="#000000" transform="rotate(90,750,370)">Utilities: Logging, Metrics, Model Management</text>
+  
+  <!-- Connecting lines to utilities -->
+  <line x1="700" y1="210" x2="720" y2="210" stroke="#4d4d4d" stroke-width="1" />
+  <line x1="700" y1="320" x2="720" y2="320" stroke="#4d4d4d" stroke-width="1" />
+  <line x1="700" y1="430" x2="720" y2="430" stroke="#4d4d4d" stroke-width="1" />
+  <line x1="700" y1="520" x2="720" y2="520" stroke="#4d4d4d" stroke-width="1" />
+</svg>

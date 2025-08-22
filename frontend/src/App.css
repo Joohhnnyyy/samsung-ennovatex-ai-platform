@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+body {
+  font-family: 'Samsung Sharp Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Samsung-specific styling */
+.samsung-container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.samsung-button {
+  @apply bg-samsung-blue text-white font-medium py-2 px-4 rounded-samsung transition-all duration-200 hover:bg-samsung-darkBlue hover:shadow-samsung-hover;
+}
+
+.samsung-button-secondary {
+  @apply bg-white text-samsung-blue border border-samsung-blue font-medium py-2 px-4 rounded-samsung transition-all duration-200 hover:bg-samsung-gray hover:shadow-samsung;
+}
+
+.samsung-card {
+  @apply bg-white rounded-samsung shadow-samsung p-6 transition-all duration-200 hover:shadow-samsung-hover;
+}
+
+.samsung-input {
+  @apply border border-gray-300 rounded-samsung px-4 py-2 focus:outline-none focus:ring-2 focus:ring-samsung-blue focus:border-transparent;
+}
+
+.samsung-heading {
+  @apply font-display font-bold text-samsung-black;
+}
+
+.samsung-gradient-bg {
+  @apply bg-gradient-to-r from-samsung-blue to-samsung-lightBlue;
+}

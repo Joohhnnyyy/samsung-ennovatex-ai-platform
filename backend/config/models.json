@@ -1,0 +1,80 @@
+{
+  "models": {
+    "samsung-t5-base": {
+      "type": "text",
+      "name": "Samsung T5 Base",
+      "description": "A text-to-text transformer model for natural language processing",
+      "parameters": {
+        "max_length": 512,
+        "temperature": 0.7,
+        "top_p": 0.9
+      }
+    },
+    "samsung-llama-7b": {
+      "type": "text",
+      "name": "Samsung LLaMA 7B",
+      "description": "A large language model optimized for Samsung devices",
+      "parameters": {
+        "max_length": 2048,
+        "temperature": 0.8,
+        "top_p": 0.95
+      }
+    },
+    "samsung-vit-base": {
+      "type": "image",
+      "name": "Samsung Vision Transformer Base",
+      "description": "A vision transformer model for image classification and analysis",
+      "parameters": {
+        "image_size": 224,
+        "patch_size": 16
+      }
+    },
+    "samsung-diffusion-v1": {
+      "type": "image",
+      "name": "Samsung Diffusion v1",
+      "description": "A diffusion model for high-quality image generation",
+      "parameters": {
+        "steps": 50,
+        "guidance_scale": 7.5
+      }
+    },
+    "samsung-wav2vec": {
+      "type": "audio",
+      "name": "Samsung Wav2Vec",
+      "description": "A speech recognition model for accurate transcription",
+      "parameters": {
+        "sample_rate": 16000,
+        "language": "en"
+      }
+    },
+    "samsung-musicgen": {
+      "type": "audio",
+      "name": "Samsung MusicGen",
+      "description": "A music generation model for creating original compositions",
+      "parameters": {
+        "duration": 30,
+        "temperature": 0.9
+      }
+    },
+    "samsung-videogen": {
+      "type": "video",
+      "name": "Samsung VideoGen",
+      "description": "A video generation model for creating short clips",
+      "parameters": {
+        "frames": 24,
+        "resolution": "720p",
+        "duration": 10
+      }
+    },
+    "samsung-multimodal-base": {
+      "type": "multimodal",
+      "name": "Samsung Multimodal Base",
+      "description": "A foundation model for processing multiple modalities",
+      "parameters": {
+        "max_text_length": 1024,
+        "max_image_size": 512,
+        "max_audio_length": 30
+      }
+    }
+  }
+}
